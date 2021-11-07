@@ -7,4 +7,4 @@
 1. Add part attribute for all shadow DOMs for CSS customization from outside.
 1. Avoid changing slotted elements (user-defined light DOM.)
     - Exception: w-defined properties of w-components.
-1. Create new Event object for all custom events, and the original event should be passed as an EventInit object as the 2nd parameter of Event constructor.
+1. Create new Event object on custom events dispatched, and the original event should be passed as an EventInit object as the 2nd parameter of Event constructor.
