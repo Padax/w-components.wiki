@@ -8,3 +8,4 @@
 1. Avoid changing slotted elements (user-defined light DOM.)
     - Exception: w-defined properties of w-components.
 1. Create new Event object on custom events dispatched, and the original event should be passed as an EventInit object as the 2nd parameter of Event constructor.
+1. Simplify structure layers to single-layered if there is only one child element to make css styles overridden easier (for example, Heading.)
